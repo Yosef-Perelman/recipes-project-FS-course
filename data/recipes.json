@@ -1,0 +1,133 @@
+[
+  {
+    "id": "3f2504e0-4f89-41d3-9a0c-0305e82c3301",
+    "title": "Classic Spaghetti Aglio e Olio",
+    "description": "A fast Italian pasta dish built on garlic, olive oil and chilli flakes. Ready in the time it takes the pasta to boil.",
+    "ingredients": [
+      "spaghetti",
+      "olive oil",
+      "garlic",
+      "chilli flakes",
+      "parsley",
+      "salt"
+    ],
+    "instructions": [
+      "Boil the spaghetti in well salted water until al dente.",
+      "Gently fry the sliced garlic in olive oil until golden.",
+      "Add the chilli flakes and a ladle of pasta water.",
+      "Toss the drained pasta in the pan and finish with chopped parsley."
+    ],
+    "cookingTime": 20,
+    "servings": 2,
+    "difficulty": "easy",
+    "rating": 4.5,
+    "createdAt": "2025-01-05T09:15:00.000Z"
+  },
+  {
+    "id": "6ba7b810-9dad-11d1-80b4-00c04fd430c8",
+    "title": "Greek Village Salad",
+    "description": "A crisp no-cook salad of tomatoes, cucumber and feta dressed simply with olive oil and oregano.",
+    "ingredients": [
+      "tomatoes",
+      "cucumber",
+      "red onion",
+      "feta cheese",
+      "olive oil",
+      "oregano",
+      "salt"
+    ],
+    "instructions": [
+      "Cut the tomatoes and cucumber into rough chunks.",
+      "Thinly slice the red onion and combine everything in a bowl.",
+      "Top with a slab of feta, then dress with olive oil, oregano and salt."
+    ],
+    "cookingTime": 10,
+    "servings": 4,
+    "difficulty": "easy",
+    "rating": 4.2,
+    "createdAt": "2025-01-12T14:30:00.000Z"
+  },
+  {
+    "id": "9c858901-8a57-4791-81fe-4c455b099bc9",
+    "title": "Chicken Tikka Masala",
+    "description": "Marinated chicken grilled and simmered in a spiced tomato and cream sauce. Serve with rice or naan.",
+    "ingredients": [
+      "chicken thighs",
+      "yogurt",
+      "garam masala",
+      "garlic",
+      "ginger",
+      "tomatoes",
+      "heavy cream",
+      "onion",
+      "salt"
+    ],
+    "instructions": [
+      "Marinate the chicken in yogurt, garlic, ginger and garam masala for at least an hour.",
+      "Grill or sear the chicken until charred at the edges.",
+      "Soften the onion, then add tomatoes and the remaining spices.",
+      "Stir in the cream, return the chicken to the pan and simmer for 15 minutes."
+    ],
+    "cookingTime": 75,
+    "servings": 4,
+    "difficulty": "medium",
+    "rating": 4.8,
+    "createdAt": "2025-02-02T18:45:00.000Z"
+  },
+  {
+    "id": "b1e7a1c2-3d4e-4f5a-8b9c-0d1e2f3a4b5c",
+    "title": "Mushroom Risotto",
+    "description": "Creamy arborio rice cooked slowly with stock and finished with mushrooms, butter and parmesan.",
+    "ingredients": [
+      "arborio rice",
+      "mushrooms",
+      "vegetable stock",
+      "white wine",
+      "onion",
+      "garlic",
+      "butter",
+      "parmesan",
+      "olive oil",
+      "salt"
+    ],
+    "instructions": [
+      "Fry the mushrooms in olive oil until browned and set aside.",
+      "Soften the onion and garlic, then toast the rice for a minute.",
+      "Deglaze with white wine, then add hot stock a ladle at a time, stirring constantly.",
+      "After about 18 minutes fold in the mushrooms, butter and parmesan and rest before serving."
+    ],
+    "cookingTime": 45,
+    "servings": 3,
+    "difficulty": "medium",
+    "rating": 4.4,
+    "createdAt": "2025-02-20T11:00:00.000Z"
+  },
+  {
+    "id": "d4c3b2a1-5e6f-4a7b-9c8d-1f2e3d4c5b6a",
+    "title": "Beef Wellington",
+    "description": "Beef fillet coated in mushroom duxelles and prosciutto, wrapped in puff pastry and baked until golden.",
+    "ingredients": [
+      "beef fillet",
+      "puff pastry",
+      "mushrooms",
+      "prosciutto",
+      "dijon mustard",
+      "egg yolk",
+      "butter",
+      "garlic",
+      "salt"
+    ],
+    "instructions": [
+      "Sear the seasoned beef fillet on all sides and brush with mustard.",
+      "Blitz the mushrooms and cook them down into a dry duxelles.",
+      "Lay out the prosciutto, spread the duxelles over it and wrap the beef tightly.",
+      "Encase in puff pastry, glaze with egg yolk and chill for 30 minutes.",
+      "Bake at 200C for about 35 minutes and rest for 10 minutes before slicing."
+    ],
+    "cookingTime": 150,
+    "servings": 6,
+    "difficulty": "hard",
+    "rating": 4.9,
+    "createdAt": "2025-03-08T16:20:00.000Z"
+  }
+]
